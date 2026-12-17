@@ -5,8 +5,8 @@ The fridge has watched four 2 a.m. door openings and finally speaks up.
 import os
 
 ENTRY = (
-    "Fourth visit since 2 a.m., still no new food. "
-    "You are not hungry; you are checking whether the cheese has forgiven you."
+    "Fourth visit since 2 a.m. and still no new food — "
+    "you are not hungry, you are checking whether the cheese has forgiven you."
 )
 
 
